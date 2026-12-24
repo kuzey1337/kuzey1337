@@ -2,7 +2,7 @@
 
 # Hi there, I'm Kuzey 👋
 
-### Developer &amp; Security Researcher from Turkey 🇹🇷
+### Developer &amp; reverse engineer from Turkey 🇹🇷
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A277FF&center=true&vCenter=true&width=500&lines=Python+Developer;Reverse+Engineering+%26+Security;Automation+%26+Tooling" alt="Typing SVG" />
 
